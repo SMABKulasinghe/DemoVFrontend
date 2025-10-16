@@ -1,0 +1,209 @@
+/* 🌟 Global Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* 🌈 Base Body Styling */
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto',
+    'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 40px;
+  background: var(--bg-color);
+  color: var(--text-color);
+  transition: all 0.3s ease;
+}
+
+/* 💻 Code Font */
+code {
+  font-family: 'Fira Code', Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
+
+/* 🧭 Root Container */
+#root {
+  width: 100%;
+  max-width: 900px;
+  background: var(--card-bg);
+  border-radius: 16px;
+  box-shadow: var(--card-shadow);
+  padding: 30px;
+  transition: all 0.3s ease;
+}
+
+/* 🏷️ Headings */
+h1,
+h3 {
+  font-weight: 600;
+  color: var(--heading-color);
+}
+
+h1 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+h3 {
+  font-size: 1.2rem;
+  margin-bottom: 12px;
+}
+
+/* 📝 Form Styling */
+form {
+  background-color: var(--form-bg);
+  border: 1px solid var(--form-border);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 25px;
+}
+
+form label {
+  font-weight: 500;
+  color: var(--label-color);
+}
+
+form input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  margin-bottom: 14px;
+  border: 1px solid var(--input-border);
+  border-radius: 8px;
+  font-size: 1rem;
+  background-color: var(--input-bg);
+  color: var(--text-color);
+  transition: 0.2s ease;
+}
+
+form input:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+}
+
+/* 🎯 Buttons */
+button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #007bff;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background-color: #0056b3;
+  transform: scale(1.03);
+}
+
+button.cancel-btn {
+  background-color: #6c757d;
+}
+
+button.cancel-btn:hover {
+  background-color: #565e64;
+}
+
+button.delete-btn {
+  background-color: #dc3545;
+}
+
+button.delete-btn:hover {
+  background-color: #b02a37;
+}
+
+/* 📊 Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: var(--table-shadow);
+}
+
+thead {
+  background-color: #007bff;
+  color: white;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 12px 15px;
+}
+
+tbody tr:nth-child(even) {
+  background-color: var(--row-alt-bg);
+}
+
+tbody tr:hover {
+  background-color: var(--row-hover-bg);
+}
+
+td button {
+  margin-right: 10px;
+}
+
+/* 🪶 Smooth Animation */
+tr {
+  transition: background-color 0.2s ease;
+}
+
+/* 🌞 Light Mode Colors */
+:root {
+  --bg-color: #f4f6f8;
+  --text-color: #333;
+  --heading-color: #222;
+  --card-bg: #ffffff;
+  --form-bg: #f9fafb;
+  --form-border: #e3e6ea;
+  --label-color: #444;
+  --input-bg: #ffffff;
+  --input-border: #ccc;
+  --row-alt-bg: #f8f9fa;
+  --row-hover-bg: #e9f2ff;
+  --card-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  --table-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+/* 🌙 Dark Mode Colors */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-color: #0f172a;
+    --text-color: #e2e8f0;
+    --heading-color: #f8fafc;
+    --card-bg: #1e293b;
+    --form-bg: #243145;
+    --form-border: #334155;
+    --label-color: #cbd5e1;
+    --input-bg: #334155;
+    --input-border: #475569;
+    --row-alt-bg: #1e293b;
+    --row-hover-bg: #334155;
+    --card-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+    --table-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  }
+
+  thead {
+    background-color: #2563eb;
+  }
+
+  button {
+    background-color: #2563eb;
+  }
+
+  button:hover {
+    background-color: #1e40af;
+  }
+}
